@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>JwtDecoder</AssemblyName>
+    <RootNamespace>JwtDecoder</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>JWT Decoder</Product>
+    <Description>Decodes JSON Web Tokens offline and optionally checks HMAC and RSA signatures.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>

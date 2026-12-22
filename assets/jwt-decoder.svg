@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="JWT Decoder">
+  <rect width="256" height="256" rx="56" fill="#7E22CE"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="62" y="116" width="132" height="94" rx="18"/>
+    <path d="M92 116V88a36 36 0 0 1 72 0v28"/>
+  </g>
+  <g fill="#FFFFFF"><circle cx="128" cy="160" r="12"/><rect x="122" y="164" width="12" height="26" rx="5"/></g>
+</svg>
